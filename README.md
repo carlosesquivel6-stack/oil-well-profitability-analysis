@@ -54,4 +54,13 @@ Los resultados se basan en los datos y supuestos de un proyecto académico.
 - Programa: Bootcamp de Data Science — TripleTen.
 - Tipo de proyecto: Modelado predictivo y análisis de riesgo financiero.
 
+## Instrucciones de ejecución
+
+1. Descargar o clonar el repositorio.
+2. Instalar las dependencias con el comando:
+
+   `pip install -r requirements.txt`
+
+3. Abrir el archivo `oil_well_analysis.ipynb`.
+4. Ejecutar las celdas del notebook en orden.
 
